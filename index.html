@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Library Membership Registration</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Library Membership Registration System</h1>
+
+    <form id="registrationForm" onsubmit="return validateForm()">
+
+        <!-- PERSONAL INFORMATION -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <div class="row">
+                <div class="field">
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="Enter full name">
+                    <span class="error" id="nameError"></span>
+                </div>
+
+                <div class="field">
+                    <label>Date of Birth</label>
+                    <input type="date" id="dob">
+                    <span class="error" id="dobError"></span>
+                </div>
+            </div>
+
+            <label>Gender</label>
+            <div class="gender">
+            <div class="gender-option">
+               <input type="radio" name="gender">
+               <span>Male</span>
+               </div>
+            
+            <div class="gender-option">
+                <input type="radio" name="gender">
+                <span>Female</span>
+                
+            </div>
+             <div class="gender-option">
+                <input type="radio" name="gender">
+                <span>Other</span>
+                
+            </div>
+            </div>
+            <span class="error" id="genderError"></span>
+            
+        </fieldset>
+
+        <!-- CONTACT DETAILS -->
+        <fieldset>
+            <legend>Contact Details</legend>
+
+            <div class="row">
+                <div class="field">
+                    <label>Email</label>
+                    <input type="text" id="email" placeholder="example@email.com">
+                    <span class="error" id="emailError"></span>
+                </div>
+
+                <div class="field">
+                    <label>Phone Number</label>
+                    <input type="text" id="phone" placeholder="11-digits">
+                    <span class="error" id="phoneError"></span>
+                </div>
+            </div>
+
+            <label>Address</label>
+            <textarea id="address" placeholder="Enter address"></textarea>
+            <span class="error" id="addressError"></span>
+        </fieldset>
+
+        <!-- ACCOUNT DETAILS -->
+        <fieldset>
+            <legend>Account / System Details</legend>
+
+            <div class="row">
+                <div class="field">
+                    <label>Password</label>
+                    <input type="password" id="password" placeholder="Create password">
+                    <span class="error" id="passwordError"></span>
+                    <div id="strengthMessage"></div>
+                </div>
+
+                <div class="field">
+                    <label>Confirm Password</label>
+                    <input type="password" id="confirmPassword">
+                    <span class="error" id="confirmPasswordError"></span>
+                </div>
+            </div>
+
+            <label>Membership Category</label>
+            <select id="membership">
+                <option value="">Select Category</option>
+                <option>Student</option>
+                <option>Faculty</option>
+                <option>Public</option>
+            </select>
+            <span class="error" id="membershipError"></span>
+        </fieldset>
+
+        <!-- ADDITIONAL INFORMATION -->
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <label>Subscription Duration</label>
+            <select id="duration">
+                <option value="">Select Duration</option>
+                <option>3 Months</option>
+                <option>6 Months</option>
+                <option>1 Year</option>
+            </select>
+            <span class="error" id="durationError"></span>
+
+
+
+
+
+
+
+
+
+             <div class="terms-box">
+    <p class="terms-title">Terms & Conditions</p>
+
+    <div class="terms-content">
+        <p>
+            • Membership is non-transferable.<br>
+            • Library resources must be used responsibly.<br>
+            • Late returns may result in penalties.<br>
+            • Membership can be cancelled for rule violations.<br>
+            • Personal data will be kept confidential.
+        </p>
+    </div>
+
+    <label class="terms-checkbox">
+        <input type="checkbox" id="terms"><br>
+        I have read and agree to the Terms & Conditions
+    </label>
+
+    <span class="error" id="termsError"></span>
+</div>
+
+
+            <label>ID Proof</label>
+            <input type="file">
+        </fieldset>
+
+        <button type="submit">Register</button>
+        
+
+    </form>
+</div>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
